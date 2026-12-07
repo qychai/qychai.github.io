@@ -18,9 +18,7 @@ Motivated by the advent of self-driving trucks, which will dramatically reduce d
 <a href="#/" onclick="visib('abstract8')">Abstract</a> 
 <div id='abstract8' style="display: none; text-align: justify; line-height: 1.2" >
 We study statistically significant findings from development RCTs published in leading economics journals. Given claimed power of 0.8, the t-statistics among rejected nulls should center near 2.8. Actual t-statistics peak well below 2.8, but above values associated with p-hacking. This suggests many RCTs are underpowered or test true nulls that should not be rejected. Using our hand-collected sample, we model the distribution of principal-hypothesis t-statistics. The estimates imply that about 30% of the published principal nulls are false discoveries and that average power against nonzero effects is 0.4. We then compare remedies. Doubling sample sizes would have little effect on the false discovery rate. Lowering the significance threshold to .005, as suggested by Benjamin et al. (2018), is somewhat more effective but sharply reduces discoveries. Instead, we argue for more targeted replication, focusing on studies with prior t-statistics in an intermediate range.</div>
-<p id="special-text">Presentations: AFE(2026)</p>
-
-
+<p id="special-text">Presentations: AFE (2026)</p>
 
 
 
@@ -29,7 +27,7 @@ We study statistically significant findings from development RCTs published in l
 <div id='abstract4' style="display: none; text-align: justify; line-height: 1.2" >
 There has been recent interest in the phenomenon of "gray divorce:" an increase in the divorce rates of older couples, as overall divorce rates have been trending downwards. In this paper, we study whether technological developments in the treatment of Erectile Dysfunction (ED) may have contributed to these changing patterns in marital stability. We use a large dataset with the universe of prescription drugs for individuals covered by employer-sponsored health insurance to create a state-level panel dataset on utilization and prices of ED medications between 2008 and 2018. We link these data to individuals in the American Community Survey based on their state of residence and survey year, and estimate the effect of ED medication use on marital stability. We find that divorce rates among men aged 50-64 are negatively associated with ED medication prices and positively associated with ED medication utilization.
 Placebo tests using other medications prevalent among older men show no relationship with divorce rates. The findings suggest that increased access to ED medications can explain about 18% of the relative increase in divorce rates of older men. </div>
-<p id="special-text">Presentations: SEHO (2026), NASM (2026), AMES (2026), NBER Health Program Meeting (2026)</a>
+<p id="special-text">Presentations: SEHO (2026), NASM (2026), AMES (2026), NBER Health Program Meeting (2026)</p>
 
 
 - <a href="" style="color:black" target="_blank">Housing Price, Internal Migration, and Intergenerational Mobility (New draft coming soon)</a>  <br/>
