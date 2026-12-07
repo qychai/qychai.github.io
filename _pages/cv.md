@@ -14,6 +14,16 @@ Motivated by the advent of self-driving trucks, which will dramatically reduce d
 <p id="special-text">Coverage: <a href="https://www.npr.org/2023/11/08/1197954539/never-have-i-ever-luddites-obsolescence" target="_blank" style="color:black;">National Public Radio</a>, <a href="https://fortune.com/2024/02/12/ai-artificial-intelligence-jobs-higher-pay-wages-threaten/" target="_blank" style="color:black;">Fortune</a> </p>
 
 
+- (In)Credible Development RCTs: False Discoveries, Low Power, and a Solution (with [Kevin Lang](https://sites.bu.edu/kevinlang/) and [Liang Zhong](https://samzl1.github.io)) [NBER Working Paper No.35999](https://www.nber.org/papers/w35999) <br/>
+<a href="#/" onclick="visib('abstract8')">Abstract</a> 
+<div id='abstract8' style="display: none; text-align: justify; line-height: 1.2" >
+We study statistically significant findings from development RCTs published in leading economics journals. Given claimed power of 0.8, the t-statistics among rejected nulls should center near 2.8. Actual t-statistics peak well below 2.8, but above values associated with p-hacking. This suggests many RCTs are underpowered or test true nulls that should not be rejected. Using our hand-collected sample, we model the distribution of principal-hypothesis t-statistics. The estimates imply that about 30% of the published principal nulls are false discoveries and that average power against nonzero effects is 0.4. We then compare remedies. Doubling sample sizes would have little effect on the false discovery rate. Lowering the significance threshold to .005, as suggested by Benjamin et al. (2018), is somewhat more effective but sharply reduces discoveries. Instead, we argue for more targeted replication, focusing on studies with prior t-statistics in an intermediate range.</div>
+<p id="special-text">Presentations: AFE(2026)</p>
+
+
+
+
+
 - <a href="https://qychai.github.io/PersonalWebsite/paper6_pill.pdf" style="color:black" target="_blank">The Potency of the Pill: ED Medications and Marital Stability</a> (with [Daniele Paserman](https://sites.google.com/view/paserman)) <br/>
 <a href="#/" onclick="visib('abstract4')">Abstract</a> 
 <div id='abstract4' style="display: none; text-align: justify; line-height: 1.2" >
@@ -47,11 +57,6 @@ While growing literature has documented the distinct characteristics of aid proj
 
 Selected Work in Progress
 ======
-- (In)Credible Development RCTs: False Discoveries, Low Power, and a Solution (with [Kevin Lang](https://sites.bu.edu/kevinlang/) and [Liang Zhong](https://samzl1.github.io)) <br/>
-<a href="#/" onclick="visib('abstract8')">Abstract</a> 
-<div id='abstract8' style="display: none; text-align: justify; line-height: 1.2" >
-We study statistically significant findings from development RCTs published in leading economics journals. Given claimed power of 0.8, the t-statistics among rejected nulls should center near 2.8. Actual t-statistics peak well below 2.8, but above values associated with p-hacking. This suggests many RCTs are underpowered or test true nulls that should not be rejected. Using our hand-collected sample, we model the distribution of principal-hypothesis t-statistics. The estimates imply that about 30% of the published principal nulls are false discoveries and that average power against nonzero effects is 0.4. We then compare remedies. Doubling sample sizes would have little effect on the false discovery rate. Lowering the significance threshold to .005, as suggested by Benjamin et al. (2018), is somewhat more effective but sharply reduces discoveries. Instead, we argue for more targeted replication, focusing on studies with prior t-statistics in an intermediate range.</div>
-<p id="special-text">Presentations: AFE(2026)</p>
 
 - Hope or Trap: Navigating the Dual Impact of Cotton Cultivation on Rural Girls’ Development (with Fei Teng and Yuan Zhang) <br/>
 <a href="#/" onclick="visib('abstract7')">Abstract</a> | Draft Coming Soon
